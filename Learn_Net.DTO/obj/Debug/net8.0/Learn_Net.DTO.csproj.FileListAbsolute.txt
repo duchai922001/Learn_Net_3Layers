@@ -1,0 +1,11 @@
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\bin\Debug\net8.0\Learn_Net.DTO.deps.json
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\bin\Debug\net8.0\Learn_Net.DTO.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\bin\Debug\net8.0\Learn_Net.DTO.pdb
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\refint\Learn_Net.DTO.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\Learn_Net.DTO.pdb
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DTO\obj\Debug\net8.0\ref\Learn_Net.DTO.dll

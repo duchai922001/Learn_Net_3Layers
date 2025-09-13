@@ -1,0 +1,17 @@
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DAL.deps.json
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DAL.runtimeconfig.json
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DAL.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DAL.pdb
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DTO.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\bin\Debug\net8.0\Learn_Net.DTO.pdb
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Ne.CD4B9ADB.Up2Date
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\refint\Learn_Net.DAL.dll
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.pdb
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\Learn_Net.DAL.genruntimeconfig.cache
+C:\Users\Admin\source\repos\Learn_Net\Learn_Net.DAL\obj\Debug\net8.0\ref\Learn_Net.DAL.dll

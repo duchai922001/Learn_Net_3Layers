@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Learn_Net.DTO/1.0.0": {
+        "runtime": {
+          "Learn_Net.DTO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Learn_Net.DTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
